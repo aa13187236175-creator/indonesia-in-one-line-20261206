@@ -7,7 +7,7 @@
 One line promoting Indonesia to the world.
 
 ```
-Indonesia: 17,000 islands, one sunrise over Borobudur, and rendang worth the flight alone — come for the beaches, stay because your heart won't leave.
+Indonesia: 17,000 islands, one sunrise over Borobudur, rendang worth the flight alone — come for the beaches, stay because your heart refuses to leave.
 ```
 
 ## Run it

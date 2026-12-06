@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "Indonesia: 17,000 islands, one sunrise over Borobudur, and rendang worth the flight alone — come for the beaches, stay because your heart won't leave."
+LINE = "Indonesia: 17,000 islands, one sunrise over Borobudur, rendang worth the flight alone — come for the beaches, stay because your heart refuses to leave."
 
 
 def main():
